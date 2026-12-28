@@ -8,8 +8,12 @@ import artworkRoutes from "./routes/artworkRoutes.js";
 import libraryRoutes from "./routes/LibraryRoutes.js";
 import profileRoutes from "./routes/profileRoutes.js";
 import starRoutes from "./routes/starRoutes.js";
+import dns from "dns";
 
 dotenv.config();
+if (process.env.MONGO_URI.startsWith("mongodb+srv://")) {
+  dns.setServers(["8.8.8.8", "1.1.1.1"]);
+}
 
 const app = express();
 const PORT = process.env.PORT || 5001;
