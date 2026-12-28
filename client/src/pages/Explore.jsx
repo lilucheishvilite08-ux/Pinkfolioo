@@ -131,14 +131,7 @@ function Explore({ onBack, onOpenArtist }) {
           {filteredArtworks.map((artwork) => (
             <article className="explore-card" key={artwork._id}>
               {artwork.imageUrl && (
-                <img
-                  src={
-                    artwork.imageUrl.startsWith("/uploads/")
-                      ? `http://localhost:5001${artwork.imageUrl}`
-                      : artwork.imageUrl
-                  }
-                  alt={artwork.title}
-                />
+                <img src={artwork.imageUrl} alt={artwork.title} />
               )}
 
               <button

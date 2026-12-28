@@ -348,11 +348,7 @@ function Studio({ onLogout, onOpenProfile, onOpenExplore }) {
               {artwork.imageUrl ? (
                 <img
                   className="artwork-preview"
-                  src={
-                    artwork.imageUrl.startsWith("/uploads/")
-                      ? `http://localhost:5001${artwork.imageUrl}`
-                      : artwork.imageUrl
-                  }
+                  src={artwork.imageUrl}
                   alt={artwork.title}
                 />
               ) : (

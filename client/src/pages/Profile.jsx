@@ -102,9 +102,7 @@ function Profile({ onBack }) {
     );
   }
 
-  const pictureToShow =
-    preview || (profilePicture ? `http://localhost:5001${profilePicture}` : "");
-
+  const pictureToShow = preview || profilePicture || "";
   return (
     <main className="profile-page">
       <button onClick={onBack}>← Back to Studio</button>

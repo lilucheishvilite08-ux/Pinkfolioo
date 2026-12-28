@@ -56,11 +56,7 @@ function PublicProfile({ onBack }) {
       <section className="public-profile-header">
         {profile.profilePicture ? (
           <img
-            src={
-              profile.profilePicture.startsWith("/uploads/")
-                ? `http://localhost:5001${profile.profilePicture}`
-                : profile.profilePicture
-            }
+            src={profile.profilePicture}
             alt={`${profile.username}'s profile`}
             className="profile-picture"
           />
@@ -82,14 +78,7 @@ function PublicProfile({ onBack }) {
             {artworks.map((artwork) => (
               <article key={artwork._id}>
                 {artwork.imageUrl && (
-                  <img
-                    src={
-                      artwork.imageUrl.startsWith("/uploads/")
-                        ? `http://localhost:5001${artwork.imageUrl}`
-                        : artwork.imageUrl
-                    }
-                    alt={artwork.title}
-                  />
+                  <img src={artwork.imageUrl} alt={artwork.title} />
                 )}
 
                 <h3>{artwork.title}</h3>

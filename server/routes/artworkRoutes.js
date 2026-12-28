@@ -10,9 +10,7 @@ router.post("/", authMiddleware, upload.single("image"), async (req, res) => {
   try {
     const { title, description, library, visibility } = req.body;
 
-    const imageUrl = req.file
-      ? `/uploads/${req.file.filename}`
-      : req.body.imageUrl || "";
+    const imageUrl = req.file ? req.file.path : req.body.imageUrl || "";
 
     if (!title || !title.trim()) {
       return res.status(400).json({

@@ -37,8 +37,7 @@ router.put(
           message: "Please choose an image.",
         });
       }
-
-      const profilePicture = `/uploads/${req.file.filename}`;
+      const profilePicture = req.file.path;
 
       const updatedUser = await User.findByIdAndUpdate(
         req.userId,
