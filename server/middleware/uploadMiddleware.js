@@ -5,8 +5,8 @@ import { CloudinaryStorage } from "multer-storage-cloudinary";
 
 cloudinary.config({
   cloud_name: process.env.yokoko,
-  api_key: process.env["659667259531467"],
-  api_secret: process.env["AyiWOKv4s_Z3-HGyPa6wEq49rP8"],
+  api_key: process.env["155744186529651"],
+  api_secret: process.env["qILsYzMQLJyZX9NeAwuuax4e1w8"],
 });
 
 const storage = new CloudinaryStorage({
