@@ -12,6 +12,10 @@ cloudinary.config({
   api_key: process.env["155744186529651"],
   api_secret: process.env["qILsYzMQLJyZX9NeAwuuax4e1w8"],
 });
+console.log(
+  "Cloudinary config check:",
+  cloudinary.config().api_key ? "API KEY LOADED" : "API KEY MISSING",
+);
 
 const storage = new CloudinaryStorage({
   cloudinary,
