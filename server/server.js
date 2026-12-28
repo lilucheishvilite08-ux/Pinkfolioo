@@ -29,8 +29,12 @@ app.use("/api/profiles", profileRoutes);
 // HANDLE UPLOAD AND SERVER ERRORS
 app.use((err, req, res, next) => {
   console.error("SERVER ERROR:", err);
+  console.error("ERROR NAME:", err.name);
+  console.error("ERROR MESSAGE:", err.message);
+  console.error("ERROR STATUS:", err.http_code || err.status);
+  console.error("ERROR DETAILS:", err.error || err.storageErrors);
 
-  res.status(err.status || 500).json({
+  res.status(err.http_code || err.status || 500).json({
     success: false,
     message: err.message || "Something went wrong.",
   });
