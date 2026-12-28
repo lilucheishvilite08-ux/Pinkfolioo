@@ -26,6 +26,15 @@ app.use("/api/stars", starRoutes);
 app.use("/api/artworks", artworkRoutes);
 app.use("/api/libraries", libraryRoutes);
 app.use("/api/profiles", profileRoutes);
+// HANDLE UPLOAD AND SERVER ERRORS
+app.use((err, req, res, next) => {
+  console.error("SERVER ERROR:", err);
+
+  res.status(err.status || 500).json({
+    success: false,
+    message: err.message || "Something went wrong.",
+  });
+});
 app.get("/api/protected", authMiddleware, (req, res) => {
   res.json({
     success: true,
