@@ -8,9 +8,9 @@ console.log("Cloudinary environment check:", {
   apiSecret: Boolean(process.env.CLOUDINARY_API_SECRET),
 });
 cloudinary.config({
-  cloud_name: process.env.yokoko,
-  api_key: process.env["155744186529651"],
-  api_secret: process.env["qILsYzMQLJyZX9NeAwuuax4e1w8"],
+  cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+  api_key: process.env.CLOUDINARY_API_KEY,
+  api_secret: process.env.CLOUDINARY_API_SECRET,
 });
 console.log(
   "Cloudinary config check:",
