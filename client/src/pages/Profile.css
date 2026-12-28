@@ -1,0 +1,140 @@
+/* MY PROFILE */
+
+.profile-page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 40px;
+  background: #fff7fb;
+  color: #75445e;
+}
+
+.profile-page h1 {
+  color: #c45d8c;
+  font-size: 30px;
+  margin: 25px 0;
+}
+
+.profile-page form {
+  max-width: 550px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #f4d5e3;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 8px 25px rgba(190, 110, 150, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-page label {
+  color: #99627e;
+  font-weight: 600;
+}
+
+.profile-page input,
+.profile-page textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #f0c5d8;
+  border-radius: 11px;
+  background: #fffafd;
+  color: #75445e;
+  font: inherit;
+  outline: none;
+}
+
+.profile-page textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.profile-page input:focus,
+.profile-page textarea:focus {
+  border-color: #d77ba4;
+  box-shadow: 0 0 0 3px #fce4ef;
+}
+
+.profile-page button {
+  width: fit-content;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #d77ba4;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.profile-page button:hover {
+  background: #c45d8c;
+  transform: translateY(-2px);
+}
+
+.profile-page p {
+  color: #a77991;
+}
+
+/* PROFILE PICTURE UPLOAD */
+
+.profile-picture-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 20px;
+}
+
+.profile-picture-preview {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f4c9dc;
+  background: #fce4ef;
+}
+
+.profile-picture-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d77ba4;
+  font-size: 48px;
+}
+
+.picture-upload-button {
+  padding: 11px 18px;
+  border-radius: 12px;
+  background: #fce4ef;
+  color: #c45d8c;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.picture-upload-button:hover {
+  background: #f9d5e5;
+  transform: translateY(-2px);
+}
+
+.profile-picture-upload p {
+  font-size: 13px;
+  color: #a77991;
+}
+.profile-page.loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.profile-page.loading-screen h1 {
+  color: #c45d8c;
+}
+
+.profile-page.loading-screen p {
+  color: #a77991;
+}

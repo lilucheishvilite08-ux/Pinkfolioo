@@ -1,0 +1,160 @@
+.star-button {
+  background: #fff0f6;
+  color: #d66b9b;
+  border: 1px solid #f2c1d7;
+  border-radius: 20px;
+  padding: 7px 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.star-button:hover {
+  background: #f9d5e5;
+  color: #c34f85;
+  transform: translateY(-2px);
+}
+
+.star-button:active {
+  transform: scale(0.95);
+}
+/* EXPLORE PAGE */
+
+.explore-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #fff7fb;
+  color: #75445e;
+  font-family: inherit;
+}
+
+.explore-page h1 {
+  color: #c45d8c;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.explore-page > p {
+  color: #a77991;
+  margin-bottom: 25px;
+}
+
+/* SEARCH BAR */
+
+.explore-page input,
+.explore-page select {
+  background: #ffffff;
+  border: 1px solid #f0c5d8;
+  border-radius: 12px;
+  padding: 12px 15px;
+  color: #75445e;
+  font-size: 14px;
+  outline: none;
+  margin-right: 12px;
+  margin-bottom: 25px;
+}
+
+.explore-page input {
+  width: 280px;
+}
+
+.explore-page input:focus,
+.explore-page select:focus {
+  border-color: #d77ba4;
+  box-shadow: 0 0 0 3px #fce4ef;
+}
+
+/* ARTWORK GRID */
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+/* ARTWORK CARDS */
+
+.explore-card {
+  background: #ffffff;
+  border: 1px solid #f4d5e3;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 5px 18px rgba(190, 110, 150, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.explore-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(190, 110, 150, 0.16);
+}
+
+.explore-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.explore-card h2 {
+  color: #bd5e89;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.explore-card p {
+  color: #997187;
+  line-height: 1.5;
+}
+
+/* ARTIST BUTTON */
+
+.explore-card button:not(.star-button) {
+  background: transparent;
+  border: none;
+  color: #c66b96;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.explore-card button:not(.star-button):hover {
+  color: #a94375;
+  text-decoration: underline;
+}
+.loading-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.loading-screen h1 {
+  color: #c45d8c;
+  font-size: 26px;
+}
+
+.loading-screen p {
+  color: #a77991;
+}
+.explore-back-button {
+  background: #fce4ef;
+  color: #c45d8c;
+  border: 1px solid #f2c1d7;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.explore-back-button:hover {
+  background: #f9d5e5;
+  transform: translateY(-2px);
+}

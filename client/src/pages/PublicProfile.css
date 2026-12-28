@@ -1,0 +1,125 @@
+/* PUBLIC ARTIST PROFILE */
+
+.public-profile-page {
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+  background: #fff7fb;
+  color: #75445e;
+}
+
+.public-profile-page > button {
+  background: #fce4ef;
+  color: #c45d8c;
+  border: 1px solid #f2c1d7;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.public-profile-page > button:hover {
+  background: #f9d5e5;
+  transform: translateY(-2px);
+}
+
+/* ARTIST HEADER */
+
+.public-profile-header {
+  background: #ffffff;
+  border: 1px solid #f4d5e3;
+  border-radius: 22px;
+  padding: 35px;
+  margin: 30px 0;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(190, 110, 150, 0.09);
+}
+
+.profile-picture {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f4c9dc;
+  background: #fce4ef;
+  color: #d77ba4;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 45px;
+}
+
+.public-profile-header h1 {
+  color: #c45d8c;
+  font-size: 28px;
+  margin: 18px 0 8px;
+}
+
+.public-profile-header p {
+  color: #a77991;
+  line-height: 1.6;
+}
+
+/* ARTWORK GALLERY */
+
+.public-artworks h2 {
+  color: #c45d8c;
+  margin-bottom: 22px;
+}
+
+.public-artwork-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.public-artwork-grid article {
+  background: #ffffff;
+  border: 1px solid #f4d5e3;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 5px 18px rgba(190, 110, 150, 0.08);
+  transition: 0.25s ease;
+}
+
+.public-artwork-grid article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(190, 110, 150, 0.16);
+}
+
+.public-artwork-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.public-artwork-grid h3 {
+  color: #bd5e89;
+  margin-bottom: 8px;
+}
+
+.public-artwork-grid p {
+  color: #997187;
+  line-height: 1.5;
+}
+
+/* LOADING AND ERROR */
+
+.public-profile-page.loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.public-profile-page.loading-screen h1 {
+  color: #c45d8c;
+}
+
+.public-profile-page .profile-error {
+  color: #c34f70;
+}
