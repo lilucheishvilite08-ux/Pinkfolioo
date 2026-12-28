@@ -36,11 +36,15 @@ router.post("/", authMiddleware, upload.single("image"), async (req, res) => {
       artwork,
     });
   } catch (error) {
-    console.error("Create artwork error:", error);
+    console.error("ARTWORK UPLOAD ERROR:", error);
+    console.error(
+      "CLOUDINARY DETAILS:",
+      error.error || error.http_code || error.message,
+    );
 
     res.status(500).json({
       success: false,
-      message: "Could not create artwork.",
+      message: error.message || "Upload failed",
     });
   }
 });
