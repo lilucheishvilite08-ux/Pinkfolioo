@@ -12,6 +12,10 @@ cloudinary.config({
   api_key: process.env.CLOUDINARY_API_KEY,
   api_secret: process.env.CLOUDINARY_API_SECRET,
 });
+cloudinary.api
+  .ping()
+  .then((result) => console.log("CLOUDINARY PING:", result))
+  .catch((error) => console.error("CLOUDINARY PING ERROR:", error));
 console.log(
   "Cloudinary config check:",
   cloudinary.config().api_key ? "API KEY LOADED" : "API KEY MISSING",
