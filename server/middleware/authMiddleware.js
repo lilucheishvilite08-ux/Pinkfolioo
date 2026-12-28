@@ -25,6 +25,7 @@ function authMiddleware(req, res, next) {
     // Allow the request to continue
     next();
   } catch (error) {
+    console.error("ARTWORK UPLOAD ERROR:", error);
     return res.status(401).json({
       success: false,
       message: "Invalid or expired token.",
