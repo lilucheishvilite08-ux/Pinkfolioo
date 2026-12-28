@@ -19,13 +19,12 @@ console.log(
 
 const storage = new CloudinaryStorage({
   cloudinary,
-  params: {
+  params: async (req, file) => ({
     folder: "pinkfolio",
-    allowed_formats: ["png", "jpg", "jpeg", "webp"],
+    public_id: `${Date.now()}-${file.originalname}`,
     resource_type: "image",
-  },
+  }),
 });
-
 const fileFilter = (req, file, cb) => {
   const allowedTypes = ["image/png", "image/jpeg", "image/webp"];
 
